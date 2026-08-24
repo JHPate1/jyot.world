@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "jyot.world",
+    "version": "5.03",
+    "weather": { "lat": 36.99, "lon": -79.89, "timezone": "America/New_York" },
+    "spotify": { "playlistId": "37i9dQZF1DXcBWIGoYBM5M" }
+  },
+  "schedule": {
+    "default": [
+      { "name": "Bus Pickup",           "start": "07:30", "end": "08:45" },
+      { "name": "Programming",          "start": "08:45", "end": "10:00" },
+      { "name": "Intermission",         "start": "10:00", "end": "10:07" },
+      { "name": "Honors English 10",    "start": "10:08", "end": "11:33" },
+      { "name": "Intermission",         "start": "11:33", "end": "11:40" },
+      { "name": "Lunch",                "start": "11:40", "end": "12:04" },
+      { "name": "Intermission",         "start": "12:04", "end": "12:11" },
+      { "name": "Chemistry",            "start": "12:11", "end": "13:35" },
+      { "name": "Intermission",         "start": "13:35", "end": "13:41" },
+      { "name": "Electronic Systems I", "start": "13:41", "end": "15:15" },
+      { "name": "Online / Work",        "start": "15:15", "end": "22:00" }
+    ],
+    "saturday": [
+      { "name": "Sleep In",  "start": "08:00", "end": "11:00" },
+      { "name": "Projects",  "start": "11:00", "end": "18:00" },
+      { "name": "Free Time", "start": "18:00", "end": "23:59" }
+    ],
+    "sunday": [
+      { "name": "Sleep In",      "start": "08:00", "end": "11:00" },
+      { "name": "Projects",      "start": "11:00", "end": "17:00" },
+      { "name": "Prep for Week", "start": "17:00", "end": "21:00" },
+      { "name": "Wind Down",     "start": "21:00", "end": "23:00" }
+    ]
+  },
+  "todos": [
+    { "text": "Finish chemistry assignment",        "done": false },
+    { "text": "Review C++ compiler code",           "done": true  },
+    { "text": "Read Honors English chapter",        "done": false },
+    { "text": "Electronic Systems lab schematic",   "done": false }
+  ],
+  "posts": [
+    { "author": "@jyot", "text": "Refactored the dashboard and split the js out of the html.", "time": "10m ago" },
+    { "author": "@jyot", "text": "Compiler tests passed.", "time": "2h ago" }
+  ],
+  "links": [
+    { "name": "github",   "url": "https://github.com" },
+    { "name": "gmail",    "url": "https://gmail.com" },
+    { "name": "youtube",  "url": "https://youtube.com" },
+    { "name": "archwiki", "url": "https://wiki.archlinux.org" }
+  ],
+  "quotes": [
+    { "text": "First, solve the problem. Then, write the code.", "author": "John Johnson" },
+    { "text": "Simplicity is prerequisite for reliability.", "author": "Edsger W. Dijkstra" },
+    { "text": "The best error message is the one that never shows up.", "author": "Thomas Fuchs" },
+    { "text": "Talk is cheap. Show me the code.", "author": "Linus Torvalds" },
+    { "text": "Programs must be written for people to read, and only incidentally for machines to execute.", "author": "Harold Abelson" },
+    { "text": "Fear is the mind-killer.", "author": "Frank Herbert" }
+  ],
+  "notes": "chem lab due thursday\ncompiler: fix parser edge case\npick up parts for esys project"
+}
