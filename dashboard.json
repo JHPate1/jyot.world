@@ -30,19 +30,19 @@
       { "name": "Prep for Week", "start": "17:00", "end": "21:00" },
       { "name": "Wind Down",     "start": "21:00", "end": "23:00" }
       },
-      "thursday": [
-  { "name": "Bus Pickup",           "start": "07:30", "end": "08:25" },
-  { "name": "Programming",          "start": "08:25", "end": "09:48" },
-  { "name": "Intermission",         "start": "09:48", "end": "09:55" },
-  { "name": "Honors English 10",    "start": "09:55", "end": "11:13" },
-  { "name": "Activity Period",      "start": "11:13", "end": "11:52" },
-  { "name": "Lunch (1st)",          "start": "11:52", "end": "12:22" },
-  { "name": "Intermission",         "start": "12:22", "end": "12:27" },
-  { "name": "Chemistry",            "start": "12:27", "end": "13:45" },
-  { "name": "Intermission",         "start": "13:45", "end": "13:52" },
-  { "name": "Electronic Systems I", "start": "13:52", "end": "15:15" },
-  { "name": "Online / Work",        "start": "15:15", "end": "22:00" }
-]
+    "thursday": [
+      { "name": "Bus Pickup",           "start": "07:30", "end": "08:25" },
+      { "name": "Programming",          "start": "08:25", "end": "09:48" },
+      { "name": "Intermission",         "start": "09:48", "end": "09:55" },
+      { "name": "Honors English 10",    "start": "09:55", "end": "11:13" },
+      { "name": "Activity Period",      "start": "11:13", "end": "11:52" },
+      { "name": "Lunch (1st)",          "start": "11:52", "end": "12:22" },
+      { "name": "Intermission",         "start": "12:22", "end": "12:27" },
+      { "name": "Chemistry",            "start": "12:27", "end": "13:45" },
+      { "name": "Intermission",         "start": "13:45", "end": "13:52" },
+      { "name": "Electronic Systems I", "start": "13:52", "end": "15:15" },
+      { "name": "Online / Work",        "start": "15:15", "end": "22:00" }
+    ]
   },
   "todos": [
     { "text": "Finish chemistry assignment",        "done": false },
